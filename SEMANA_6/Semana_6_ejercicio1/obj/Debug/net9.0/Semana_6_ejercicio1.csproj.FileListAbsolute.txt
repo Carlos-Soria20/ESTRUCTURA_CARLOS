@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\bin\Debug\net9.0\Semana_6_ejercicio1.exe
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\bin\Debug\net9.0\Semana_6_ejercicio1.deps.json
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\bin\Debug\net9.0\Semana_6_ejercicio1.runtimeconfig.json
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\bin\Debug\net9.0\Semana_6_ejercicio1.dll
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\bin\Debug\net9.0\Semana_6_ejercicio1.pdb
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.AssemblyInfo.cs
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.sourcelink.json
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.dll
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\refint\Semana_6_ejercicio1.dll
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.pdb
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\Semana_6_ejercicio1.genruntimeconfig.cache
+C:\Users\User\Desktop\PROYECTO_SORIA\SEMANA_6\Semana_6_ejercicio1\obj\Debug\net9.0\ref\Semana_6_ejercicio1.dll
